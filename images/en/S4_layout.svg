@@ -19,7 +19,7 @@
   <text class="desc" x="28" y="60">Breadcrumb: Projects / Name / Cases</text>
   <rect class="bx" x="16" y="90" width="573.75" height="140" rx="6"/>
   <text class="area" x="28" y="113">B Tree panel</text>
-  <text class="desc" x="28" y="134">Toolbar: ☑ select all · 📁 folder count · 📄 case count · 🔄 · 🌳 view mode · ↕ edit order</text>
+  <text class="desc" x="28" y="134">Toolbar: ☑ all · 📁 folders · 📄 cases · 🔄 · 🌳 view · ↕ order</text>
   <text class="desc" x="28" y="153">search: Name · ID · tag (comma-separated multi-search)</text>
   <text class="desc" x="28" y="172">Virtual nodes: all Test Cases / cases outside folders</text>
   <text class="desc" x="28" y="191">Folder·case tree (drag handle ⋮⋮ · revealed on hover)</text>

@@ -38,7 +38,7 @@
   <text class="desc" x="340.667" y="246">Job list · Cron expr</text>
   <text class="desc" x="340.667" y="265">Last execution · manual execution · pause</text>
   <rect class="bx-dq" x="641.333" y="202" width="302.667" height="83" rx="6"/>
-  <text class="area" x="653.333" y="225">translation management /translation-management</text>
+  <text class="area" x="653.333" y="225">translations /translation-management</text>
   <text class="desc" x="653.333" y="246">Edit key/value by lang</text>
   <text class="desc" x="653.333" y="265">Gap stats · category</text>
   <rect class="bx-ac" x="16" y="295" width="928" height="64" rx="6"/>

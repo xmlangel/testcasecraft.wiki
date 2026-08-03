@@ -29,8 +29,8 @@
   <text class="desc" x="348" y="119">Execution 3</text>
   <text class="desc" x="446" y="119">Test Results</text>
   <text class="desc" x="536" y="119">Automated Tests</text>
-  <text class="desc" x="644" y="119">RAG Documents</text>
-  <text class="desc" x="726" y="119">Exploratory Sessions</text>
+  <text class="desc" x="644" y="119">RAG</text>
+  <text class="desc" x="726" y="119">Exploratory</text>
 
   <rect class="box" x="16" y="146" width="928" height="188" rx="6"/>
   <text class="label" x="30" y="170">A Plan list</text>
